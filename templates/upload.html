@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card p-4 shadow" style="max-width: 500px; margin: auto;">
+    <h3 class="mb-4 text-center">Upload Room Image</h3>
+
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <label class="form-label fw-bold">Select a room image</label>
+        <input type="file" name="room_image" required class="form-control mb-3">
+
+        <label class="form-label fw-bold">Choose Design Style</label>
+        <select name="style" class="form-select mb-3" required>
+            <option value="modern">Modern</option>
+            <option value="minimalist">Minimalist</option>
+            <option value="luxury">Luxury</option>
+            <option value="traditional">Traditional</option>
+            <option value="scandinavian">Scandinavian</option>
+        </select>
+
+        <button class="btn btn-primary w-100 mt-3">Enhance Room</button>
+    </form>
+</div>
+
+{% endblock %}

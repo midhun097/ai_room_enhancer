@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3 class="mb-4">Enhanced Result (Style: {{ style|title }})</h3>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header text-center fw-bold">Original Image</div>
+            <img src="{{ original }}" class="img-fluid">
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header text-center fw-bold">Enhanced Image</div>
+            <img src="{{ enhanced }}" class="img-fluid">
+        </div>
+    </div>
+</div>
+
+{% endblock %}
